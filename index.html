@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Min dag: hele dagen din, samlet på ett sted</title>
+<meta name="description" content="Se hvordan Min dag samler planen for dagen, middag og handleliste, de store dagene dine og sakene som angår deg. Med video, presentasjon og ferdig materiell for deg som vil fortelle andre om Min dag.">
+<meta name="robots" content="noindex">
+<style>
+:root{--navy:#0f2235;--deep:#0a1828;--mint:#7dffb3;--gold:#f2c14e;--light:#eef3f7;--ink:#10202e;--muted:#4f5b69;--soft:#c9d6e3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--light);line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;padding:18px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{background:#fff;border-radius:12px;padding:6px 10px;display:inline-flex}
+.logo img{height:40px;width:auto;display:block}
+header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 18px}
+header nav a{font-weight:700;color:var(--mint);text-decoration:none;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 20% 0%,#17385a 0%,var(--navy) 55%,var(--deep) 100%);color:#fff;padding:40px 0 64px}
+.thought{font-style:italic;font-size:clamp(20px,3vw,28px);font-weight:700}
+.hero .thought{color:var(--soft)}
+.hero h1{font-size:clamp(44px,8vw,92px);line-height:1.02;letter-spacing:-.02em;font-weight:900;margin:10px 0 28px;color:var(--gold)}
+.video{border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);background:#000}
+.video video{width:100%;height:auto;display:block}
+.note{color:var(--soft);font-size:15px;margin-top:12px}
+section.beat{padding:64px 0;border-bottom:1px solid #d6e0e8}
+.beat .wrap{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:center}
+.beat .thought{color:var(--muted)}
+.bar{width:120px;height:6px;background:var(--mint);border-radius:3px;margin:20px 0}
+.beat h2{font-size:clamp(32px,5.5vw,60px);line-height:1.05;letter-spacing:-.02em;font-weight:900;max-width:16ch}
+.beat p{font-size:clamp(18px,2.3vw,21px);max-width:58ch;margin-top:16px;color:#263646}
+.beat img{width:100%;height:auto;border-radius:16px;box-shadow:0 16px 40px rgba(15,34,53,.25)}
+.status{display:inline-block;margin-top:16px;font-size:14px;font-weight:700;color:#1d5c66;background:#dcefee;border-radius:99px;padding:4px 12px}
+.status.kommer{color:#6b4e00;background:#fbeec6}
+.kit{background:var(--navy);color:#fff;padding:72px 0}
+.kit h2{font-size:clamp(32px,5vw,52px);font-weight:900;color:var(--gold);letter-spacing:-.02em}
+.kit .lead{color:var(--soft);font-size:20px;margin:12px 0 32px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#16314d;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:20px}
+.card p{color:var(--soft);font-size:15px;flex:1}
+.card a{display:inline-block;margin-top:6px;background:var(--mint);color:var(--navy);font-weight:900;text-decoration:none;border-radius:99px;padding:10px 18px;text-align:center}
+.rules{margin-top:36px;background:#132a42;border-radius:16px;padding:22px 24px}
+.rules h3{color:var(--mint);margin-bottom:8px}
+.rules li{margin:6px 0 6px 20px;color:#e3eef5}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:20px}
+.thumbs a{display:block}.thumbs img{width:100%;border-radius:10px;display:block}
+.end{background:var(--deep);color:#fff;text-align:center;padding:72px 0}
+.end h2{color:var(--gold);font-size:clamp(36px,6vw,68px);line-height:1.05;font-weight:900;letter-spacing:-.02em}
+.end p{font-size:20px;margin:16px auto 28px;max-width:46ch;color:#e3eef5}
+.btn{display:inline-block;background:var(--mint);color:var(--navy);font-weight:900;font-size:20px;text-decoration:none;border-radius:99px;padding:16px 32px}
+a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+footer{background:#071320;color:#a9b8c6;font-size:14px;padding:22px 0;text-align:center}
+@media (max-width:760px){.beat .wrap{grid-template-columns:1fr}.beat img{max-width:320px}header nav a{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="logo"><img src="media/logo.png" alt="StemmeApp og VoteApp" width="123" height="40"></span>
+  <nav><a href="#materiell">For markedsførere</a><a href="https://test.voteapp.eu/">Prøv Min dag</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <p class="thought">«Dagen er full før jeg har stått opp.»</p>
+  <h1>Én side. Hele dagen din.</h1>
+  <div class="video">
+    <video controls playsinline preload="none" poster="media/plakat.jpg" width="1280" height="720">
+      <source src="media/mindag-demovideo.mp4" type="video/mp4">
+      Nettleseren din kan ikke spille av videoen.
+    </video>
+  </div>
+  <p class="note">95 sekunder med lyd. Trykk på spill når du vil.</p>
+</div></section>
+
+<section class="beat"><div class="wrap"><div>
+  <p class="thought">«Hva var det jeg skulle i dag igjen?»</p><div class="bar"></div>
+  <h2>Dagens plan. Ett steg om gangen.</h2>
+  <p>Du ser været der du bor, dagslyset og planen for dagen. Det du har gjort, krysser du av. Resten kan vente.</p>
+  <span class="status">Finnes i prøveversjonen</span>
+</div><img src="media/materiell/mindag_02-plan_kvadrat.jpg" alt="Dagens plan i Min dag på mobilen" width="1080" height="1080" loading="lazy"></div></section>
+
+<section class="beat"><div class="wrap"><div>
+  <p class="thought">«Hva skal vi ha til middag i dag?»</p><div class="bar"></div>
+  <h2>Middagen er valgt. Handlelista er klar.</h2>
+  <p>Velg middagene for uka. Kryss av det du har hjemme, så lager Min dag handlelista for deg.</p>
+  <span class="status">Finnes i prøveversjonen</span>
+</div><img src="media/materiell/mindag_03-middag_kvadrat.jpg" alt="Middager og handleliste i Min dag" width="1080" height="1080" loading="lazy"></div></section>
+
+<section class="beat"><div class="wrap"><div>
+  <p class="thought">«Vi ser hverandre altfor sjelden.»</p><div class="bar"></div>
+  <h2>Spillkveld for hele familien.</h2>
+  <p>Snart kan familien finne en kveld som passer, stemme på hva dere vil spille, og samles. Også når dere bor langt fra hverandre.</p>
+  <span class="status kommer">Kommer snart</span>
+</div><img src="media/materiell/mindag_04-familiespill_kvadrat.jpg" alt="Familiens spillkveld i Min dag" width="1080" height="1080" loading="lazy"></div></section>
+
+<section class="beat"><div class="wrap"><div>
+  <p class="thought">«Jeg har en idé, men vet ikke hvor jeg skal begynne.»</p><div class="bar"></div>
+  <h2>Fra idé til plan. Ett steg om dagen.</h2>
+  <p>Med MinBiz skriver du hva du kan, og hva du vil oppnå. Du får en plan, og neste steg dukker opp i dagen din.</p>
+  <span class="status">Første versjon, under testing</span>
+</div><img src="media/materiell/mindag_05-minbiz_kvadrat.jpg" alt="MinBiz på mobilen" width="1080" height="1080" loading="lazy"></div></section>
+
+<section class="beat"><div class="wrap"><div>
+  <p class="thought">«Ingen husker de store dagene mine.»</p><div class="bar"></div>
+  <h2>Dine store dager. Din egen sang.</h2>
+  <p>Legg inn dagene som betyr noe for deg, og se hvordan himmelen sto den dagen. Morgensangen din kan til og med synge navnet ditt. Himmelen er tradisjon og inspirasjon, ikke en spådom.</p>
+  <span class="status">Finnes i prøveversjonen</span>
+</div><img src="media/materiell/mindag_06-store-dager_kvadrat.jpg" alt="Dine store dager i Min dag" width="1080" height="1080" loading="lazy"></div></section>
+
+<section class="beat"><div class="wrap"><div>
+  <p class="thought">«Det som angår meg, får jeg vite om for sent.»</p><div class="bar"></div>
+  <h2>Sakene som angår deg, møter deg her.</h2>
+  <p>Velg det du bryr deg om. Sakene i VoteApp om akkurat det, dukker opp i dagen din. Det du lagrer om deg selv, holdes adskilt fra det du svarer i en sak.</p>
+  <span class="status">Rådgivende, aldri et offisielt valg</span>
+</div><img src="media/materiell/mindag_07-saker_kvadrat.jpg" alt="Interesser og saker for meg i Min dag" width="1080" height="1080" loading="lazy"></div></section>
+</main>
+
+<section class="kit" id="materiell"><div class="wrap">
+  <h2>For deg som vil fortelle andre om Min dag</h2>
+  <p class="lead">Her er alt du trenger: videoen, en presentasjon, bilder til sosiale medier og ferdige tekster. Bruk det som det er, eller med dine egne ord.</p>
+  <div class="grid">
+    <div class="card"><h3>Presentasjon</h3><p>14 lysbilder: hva Min dag er, hvem den passer for, de sju budskapene, pris og hvordan vi snakker om den.</p>
+      <a href="media/mindag_presentasjon-for-markedsforere_2026-11-27.pptx" download>PowerPoint</a>
+      <a href="media/mindag_presentasjon-for-markedsforere_2026-11-27.pdf" download>PDF</a></div>
+    <div class="card"><h3>Demovideo</h3><p>95 sekunder, 16:9, norsk stemme. Full utgave til skjerm og møter, lett utgave til mobil og e-post.</p>
+      <a href="media/mindag_demovideo_1080p_2026-11-27.mp4" download>Full (1080p, 44 MB)</a>
+      <a href="media/mindag-demovideo.mp4" download>Lett (720p, 5 MB)</a></div>
+    <div class="card"><h3>Bilder</h3><p>14 bilder: kvadratisk (1080×1080) og stående (1080×1920) for hvert av de sju budskapene.</p>
+      <a href="media/mindag_bilder-sosiale-medier_2026-11-27.zip" download>Last ned alle (zip)</a></div>
+    <div class="card"><h3>Ferdige tekster</h3><p>Sju korte innlegg, ett til hvert bilde, og en kort e-post.</p>
+      <a href="media/mindag_ferdige-tekster_2026-11-27.txt" download>Last ned tekstene</a></div>
+  </div>
+  <div class="thumbs" aria-label="Bildene, ett og ett">
+    <a href="media/materiell/mindag_01-hele-dagen_kvadrat.jpg" download><img src="media/materiell/mindag_01-hele-dagen_kvadrat.jpg" alt="Én side. Hele dagen din." loading="lazy" width="1080" height="1080"></a>
+    <a href="media/materiell/mindag_02-plan_kvadrat.jpg" download><img src="media/materiell/mindag_02-plan_kvadrat.jpg" alt="Dagens plan. Ett steg om gangen." loading="lazy" width="1080" height="1080"></a>
+    <a href="media/materiell/mindag_03-middag_kvadrat.jpg" download><img src="media/materiell/mindag_03-middag_kvadrat.jpg" alt="Middagen er valgt. Handlelista er klar." loading="lazy" width="1080" height="1080"></a>
+    <a href="media/materiell/mindag_04-familiespill_kvadrat.jpg" download><img src="media/materiell/mindag_04-familiespill_kvadrat.jpg" alt="Spillkveld for hele familien. Kommer snart." loading="lazy" width="1080" height="1080"></a>
+    <a href="media/materiell/mindag_05-minbiz_kvadrat.jpg" download><img src="media/materiell/mindag_05-minbiz_kvadrat.jpg" alt="Fra idé til plan. Ett steg om dagen." loading="lazy" width="1080" height="1080"></a>
+    <a href="media/materiell/mindag_06-store-dager_kvadrat.jpg" download><img src="media/materiell/mindag_06-store-dager_kvadrat.jpg" alt="Dine store dager. Din egen sang." loading="lazy" width="1080" height="1080"></a>
+    <a href="media/materiell/mindag_07-saker_kvadrat.jpg" download><img src="media/materiell/mindag_07-saker_kvadrat.jpg" alt="Sakene som angår deg, møter deg her." loading="lazy" width="1080" height="1080"></a>
+  </div>
+  <div class="rules">
+    <h3>Slik snakker vi om Min dag</h3>
+    <ul>
+      <li>Varmt og jordnært, uten press, falsk knapphet eller overdrivelse av hva KI kan.</li>
+      <li>Si «kommer» om det som ikke er bygget, og «prøveversjon» om resten.</li>
+      <li>Saker i VoteApp er rådgivende, aldri et offisielt valg.</li>
+      <li>Ikke bruk Lotto eller pengespill i markedsføringen. Familiespill er det vi viser.</li>
+      <li>Pris: 7 dager gratis, deretter 9 euro i måneden. Man kan slutte når man vil.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <h2>Min dag. Prøv gratis i sju dager.</h2>
+  <p>Du bestemmer selv, og du kan slutte når du vil.</p>
+  <a class="btn" href="https://test.voteapp.eu/">Se din egen dag</a>
+</div></section>
+
+<footer>Min dag er en del av VoteApp, under utvikling og i test. Ingen sporing på denne siden.</footer>
+</body>
+</html>
